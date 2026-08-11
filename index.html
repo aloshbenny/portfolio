@@ -1,0 +1,1077 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Alosh Benny — Computer Science Engineer & Full-Stack Developer</title>
+    <meta name="description" content="Portfolio of Alosh Benny — a Computer Science Engineering student passionate about building modern web applications, scalable systems, and intelligent computing solutions." />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-dim": "#d8dadc",
+                        "outline-variant": "#c6c6cd",
+                        "on-background": "#191c1e",
+                        "primary-fixed": "#dae2fd",
+                        "on-error-container": "#93000a",
+                        "on-primary-container": "#7c839b",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed-variant": "#3f465c",
+                        "primary-fixed-dim": "#bec6e0",
+                        "tertiary-container": "#0b1c30",
+                        "secondary-container": "#2170e4",
+                        "inverse-primary": "#bec6e0",
+                        "tertiary-fixed-dim": "#b7c8e1",
+                        "on-tertiary-container": "#75859d",
+                        "on-secondary": "#ffffff",
+                        "surface-variant": "#e0e3e5",
+                        "surface-container-highest": "#e0e3e5",
+                        "tertiary-fixed": "#d3e4fe",
+                        "surface-bright": "#f7f9fb",
+                        "secondary": "#0058be",
+                        "inverse-on-surface": "#eff1f3",
+                        "tertiary": "#000000",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#38485d",
+                        "error": "#ba1a1a",
+                        "on-primary": "#ffffff",
+                        "primary-container": "#131b2e",
+                        "on-primary-fixed": "#131b2e",
+                        "primary": "#000000",
+                        "on-surface": "#191c1e",
+                        "outline": "#76777d",
+                        "secondary-fixed-dim": "#adc6ff",
+                        "secondary-fixed": "#d8e2ff",
+                        "surface-tint": "#565e74",
+                        "surface-container-high": "#e6e8ea",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface-variant": "#45464d",
+                        "background": "#f7f9fb",
+                        "on-error": "#ffffff",
+                        "surface-container": "#eceef0",
+                        "on-tertiary-fixed": "#0b1c30",
+                        "inverse-surface": "#2d3133",
+                        "on-secondary-container": "#fefcff",
+                        "surface": "#f7f9fb",
+                        "surface-container-low": "#f2f4f6",
+                        "on-secondary-fixed-variant": "#004395",
+                        "on-secondary-fixed": "#001a42"
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.25rem",
+                        lg: "0.5rem",
+                        xl: "0.75rem",
+                        full: "9999px"
+                    },
+                    spacing: {
+                        "stack-md": "32px",
+                        "container-max": "1200px",
+                        "stack-lg": "64px",
+                        "section-padding": "120px",
+                        unit: "8px",
+                        gutter: "24px",
+                        "stack-sm": "16px"
+                    },
+                    fontFamily: {
+                        "headline-lg-mobile": ["Plus Jakarta Sans"],
+                        "label-sm": ["JetBrains Mono"],
+                        button: ["Inter"],
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "body-lg": ["Inter"],
+                        display: ["Plus Jakarta Sans"],
+                        "body-md": ["Inter"],
+                        "headline-md": ["Plus Jakarta Sans"]
+                    },
+                    fontSize: {
+                        "headline-lg-mobile": ["32px", { lineHeight: "1.2", fontWeight: "700" }],
+                        "label-sm": ["13px", { lineHeight: "1.4", letterSpacing: "0.05em", fontWeight: "500" }],
+                        button: ["14px", { lineHeight: "1", letterSpacing: "0.01em", fontWeight: "600" }],
+                        "headline-lg": ["40px", { lineHeight: "1.2", letterSpacing: "-0.01em", fontWeight: "700" }],
+                        "body-lg": ["18px", { lineHeight: "1.6", fontWeight: "400" }],
+                        display: ["64px", { lineHeight: "1.1", letterSpacing: "-0.02em", fontWeight: "800" }],
+                        "body-md": ["16px", { lineHeight: "1.5", fontWeight: "400" }],
+                        "headline-md": ["24px", { lineHeight: "1.3", fontWeight: "600" }]
+                    }
+                }
+            }
+        };
+    </script>
+    <style>
+        @layer base {
+            html, body {
+                margin: 0;
+                padding: 0;
+            }
+            body {
+                overscroll-behavior: none;
+                background-color: #f7f9fb;
+            }
+            main > :first-child {
+                margin-top: 0 !important;
+            }
+            main > :last-child {
+                margin-bottom: 0 !important;
+            }
+        }
+
+        ::-webkit-scrollbar {
+            display: none;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 80px;
+        }
+
+        /* ───── Animations ───── */
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to   { opacity: 1; }
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes scrollDown {
+            0%   { transform: translateY(-100%); }
+            100% { transform: translateY(200%); }
+        }
+        @keyframes fade-in-up {
+            from { opacity: 0; transform: translateY(20px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        .animate-fade-in-up {
+            animation-name: fadeInUp;
+            animation-duration: 0.8s;
+            animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        /* Scroll-triggered reveal */
+        .reveal-on-scroll {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal-on-scroll.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Mobile Nav Overlay */
+        #mobileNav {
+            transform: translateX(100%);
+            transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        #mobileNav.open {
+            transform: translateX(0);
+        }
+
+        /* Active nav highlight */
+        nav a.active-link {
+            color: #0058be !important;
+            font-weight: 600 !important;
+        }
+    </style>
+</head>
+
+<body class="bg-surface font-body-md text-on-surface antialiased">
+
+    <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
+    <header id="siteHeader" class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]">
+        <div class="h-[80px] max-w-[1200px] mx-auto px-gutter flex items-center justify-between">
+            <div class="flex items-center gap-4">
+                <a href="#home" class="font-headline-md text-headline-md text-primary tracking-tight no-underline">Alosh Benny</a>
+            </div>
+            <nav id="desktopNav" class="hidden md:flex items-center gap-8">
+                <a class="font-button text-button text-on-surface-variant hover:text-secondary transition-colors" href="#home">Home</a>
+                <a class="font-button text-button text-on-surface-variant hover:text-secondary transition-colors" href="#about">About</a>
+                <a class="font-button text-button text-on-surface-variant hover:text-secondary transition-colors" href="#skills">Skills</a>
+                <a class="font-button text-button text-on-surface-variant hover:text-secondary transition-colors" href="#projects">Projects</a>
+                <a class="font-button text-button text-on-surface-variant hover:text-secondary transition-colors" href="#education">Education</a>
+                <a class="font-button text-button text-on-surface-variant hover:text-secondary transition-colors" href="#contact">Contact</a>
+            </nav>
+            <div class="flex items-center gap-4">
+                <img alt="Profile" class="w-8 h-8 rounded-full object-cover shadow-sm" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgOvoJLXmYdm6-aTx2-AdbO51buSy_C5q6tRsOa7j_BeHuKKM5VkKaoaRyqjTWTczDOtAG09c4iyZ1D537BM5V2WsrzR2AzwH288C8NzGrgMUR3FBHayoL36xYXKsG1PJ9ZtK6CfG8qf9b9AvfDasqiGtILLkx8HPyaX2IRAhYaY5KsyGivbkjtNTu4l5xZIeAzSWp1mO15ek9g4Vm-Ohgy9bpe1B0Z1NftprqkurduzAHwR2hJ-B0vg" />
+                <button id="menuToggle" class="md:hidden material-symbols-outlined text-on-surface text-[28px] cursor-pointer" aria-label="Open menu">menu</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ═══════ MOBILE NAV DRAWER ═══════ -->
+    <div id="mobileNav" class="fixed inset-0 z-[60] bg-surface/95 backdrop-blur-2xl flex flex-col items-center justify-center gap-8 md:hidden">
+        <button id="menuClose" class="absolute top-6 right-6 material-symbols-outlined text-on-surface text-[32px] cursor-pointer" aria-label="Close menu">close</button>
+        <a class="font-headline-md text-headline-md text-primary hover:text-secondary transition-colors mobile-link" href="#home">Home</a>
+        <a class="font-headline-md text-headline-md text-primary hover:text-secondary transition-colors mobile-link" href="#about">About</a>
+        <a class="font-headline-md text-headline-md text-primary hover:text-secondary transition-colors mobile-link" href="#skills">Skills</a>
+        <a class="font-headline-md text-headline-md text-primary hover:text-secondary transition-colors mobile-link" href="#projects">Projects</a>
+        <a class="font-headline-md text-headline-md text-primary hover:text-secondary transition-colors mobile-link" href="#education">Education</a>
+        <a class="font-headline-md text-headline-md text-primary hover:text-secondary transition-colors mobile-link" href="#contact">Contact</a>
+    </div>
+
+    <!-- ═══════════════════════════ MAIN CONTENT ═══════════════════════════ -->
+    <main class="w-full pt-[80px] min-h-screen">
+        <div class="flex flex-col w-full">
+
+            <!-- ═══════ SECTION 1 · HOME / HERO ═══════ -->
+            <section id="home" class="relative min-h-[calc(100vh-80px)] flex items-center justify-center pt-stack-lg pb-section-padding px-gutter overflow-hidden">
+                <!-- Ambient blobs -->
+                <div class="absolute inset-0 overflow-hidden pointer-events-none">
+                    <div class="absolute top-1/4 left-1/4 w-[50vw] h-[50vw] bg-secondary-fixed-dim/20 rounded-full blur-[120px] mix-blend-multiply animate-pulse" style="animation-duration: 8s;"></div>
+                    <div class="absolute bottom-1/4 right-1/4 w-[40vw] h-[40vw] bg-primary-fixed/20 rounded-full blur-[100px] mix-blend-multiply animate-pulse" style="animation-duration: 12s; animation-delay: -4s;"></div>
+                </div>
+
+                <div class="max-w-container-max w-full mx-auto relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+                    <!-- Text Column -->
+                    <div class="lg:col-span-6 flex flex-col items-start gap-stack-sm opacity-0 translate-y-8 animate-[slideUp_0.8s_ease-out_forwards]">
+                        <div class="flex items-center gap-3">
+                            <span class="w-8 h-[1px] bg-secondary"></span>
+                            <span class="font-label-sm text-label-sm text-secondary tracking-widest uppercase">Hello, I'm</span>
+                        </div>
+                        <h1 class="font-display text-display text-primary">Alosh Benny</h1>
+                        <h2 class="font-headline-lg text-headline-lg text-on-surface-variant max-w-[80%]">Computer Science Engineering Student</h2>
+                        <p class="font-body-lg text-body-lg text-on-surface-variant mt-stack-sm max-w-xl leading-relaxed">
+                            Passionate about building modern web applications and solving complex problems with code. Currently studying at Vimal Jyothi Engineering College.
+                        </p>
+                        <div class="flex flex-wrap items-center gap-4 mt-stack-md">
+                            <a class="inline-flex items-center justify-center px-6 py-4 bg-primary text-on-primary font-button text-button rounded-full hover:bg-secondary hover:-translate-y-1 transition-all duration-300 shadow-md hover:shadow-xl group" href="#projects">
+                                View My Work
+                                <span class="material-symbols-outlined ml-2 text-[20px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                            </a>
+                            <a class="inline-flex items-center justify-center px-6 py-4 bg-transparent text-primary font-button text-button rounded-full border border-primary/20 hover:border-primary hover:bg-surface-container-high transition-all duration-300" href="#contact">
+                                Get in Touch
+                                <span class="material-symbols-outlined ml-2 text-[20px]">mail</span>
+                            </a>
+                        </div>
+                        <div class="mt-stack-lg flex items-center gap-6 opacity-0 animate-[fadeIn_1s_ease-out_1s_forwards]">
+                            <div class="flex flex-col">
+                                <span class="font-headline-md text-primary">3+</span>
+                                <span class="font-label-sm text-on-surface-variant uppercase tracking-wider">Years Coding</span>
+                            </div>
+                            <div class="w-[1px] h-12 bg-outline-variant/30"></div>
+                            <div class="flex flex-col">
+                                <span class="font-headline-md text-primary">15+</span>
+                                <span class="font-label-sm text-on-surface-variant uppercase tracking-wider">Projects Built</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Portrait Column -->
+                    <div class="lg:col-span-5 lg:col-start-8 relative mt-stack-lg lg:mt-0 opacity-0 translate-y-8 animate-[slideUp_0.8s_ease-out_0.2s_forwards]">
+                        <div class="relative w-full aspect-square max-w-[500px] mx-auto">
+                            <div class="absolute inset-4 bg-surface-container-highest rounded-full blur-2xl"></div>
+                            <div class="relative w-full h-full rounded-3xl overflow-hidden shadow-2xl bg-surface-container transform rotate-3 hover:rotate-0 transition-transform duration-500 ease-out group">
+                                <img alt="Alosh Benny Portrait" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgOvoJLXmYdm6-aTx2-AdbO51buSy_C5q6tRsOa7j_BeHuKKM5VkKaoaRyqjTWTczDOtAG09c4iyZ1D537BM5V2WsrzR2AzwH288C8NzGrgMUR3FBHayoL36xYXKsG1PJ9ZtK6CfG8qf9b9AvfDasqiGtILLkx8HPyaX2IRAhYaY5KsyGivbkjtNTu4l5xZIeAzSWp1mO15ek9g4Vm-Ohgy9bpe1B0Z1NftprqkurduzAHwR2hJ-B0vg" />
+                                <div class="absolute top-6 -left-4 px-4 py-2 bg-surface/90 backdrop-blur-md rounded-lg shadow-lg rotate-[-12deg] group-hover:rotate-0 transition-transform duration-500 delay-100 flex items-center gap-2">
+                                    <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                                    <span class="font-label-sm text-primary">Available for Hire</span>
+                                </div>
+                                <div class="absolute bottom-6 -right-4 px-4 py-3 bg-primary text-on-primary rounded-xl shadow-xl rotate-[6deg] group-hover:rotate-0 transition-transform duration-500 delay-200">
+                                    <span class="font-label-sm block opacity-70">Focus</span>
+                                    <span class="font-button">Full-Stack Dev</span>
+                                </div>
+                            </div>
+                            <div class="absolute -z-10 -bottom-8 -left-8 text-outline-variant/20 font-display text-[120px] select-none pointer-events-none">{"}</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Scroll indicator -->
+                <div class="absolute bottom-stack-md left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 opacity-0 animate-[fadeIn_1s_ease-out_1.5s_forwards]">
+                    <span class="font-label-sm text-on-surface-variant uppercase tracking-widest text-[10px]">Scroll</span>
+                    <div class="w-[1px] h-12 bg-outline-variant relative overflow-hidden">
+                        <div class="absolute top-0 left-0 w-full h-1/2 bg-primary animate-[scrollDown_2s_ease-in-out_infinite]"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Featured Expertise Highlight (Home sub-section) -->
+            <section class="py-section-padding px-gutter bg-surface-container-lowest relative z-20">
+                <div class="max-w-container-max mx-auto">
+                    <div class="flex flex-col md:flex-row md:items-end justify-between gap-stack-md mb-stack-lg reveal-on-scroll">
+                        <div class="max-w-xl">
+                            <h3 class="font-headline-lg text-headline-lg text-primary mb-stack-sm">Featured Expertise.</h3>
+                            <p class="font-body-lg text-on-surface-variant">Specializing in modern web architectures and clean, maintainable code.</p>
+                        </div>
+                        <a class="inline-flex items-center gap-2 font-button text-secondary hover:text-primary transition-colors group" href="#skills">
+                            View all skills
+                            <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">trending_flat</span>
+                        </a>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+                        <div class="p-8 bg-surface-container-low rounded-2xl shadow-sm hover:shadow-lg hover:-translate-y-2 transition-all duration-300 group reveal-on-scroll">
+                            <div class="w-14 h-14 bg-primary/5 rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-on-primary transition-colors text-primary">
+                                <span class="material-symbols-outlined text-[28px]">code</span>
+                            </div>
+                            <h4 class="font-headline-md text-primary mb-3">Frontend Dev</h4>
+                            <p class="font-body-md text-on-surface-variant mb-6">Building responsive, accessible, and performant user interfaces using modern frameworks.</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 bg-surface text-on-surface font-label-sm text-label-sm rounded-md border border-outline-variant/20">React</span>
+                                <span class="px-3 py-1 bg-surface text-on-surface font-label-sm text-label-sm rounded-md border border-outline-variant/20">Tailwind</span>
+                                <span class="px-3 py-1 bg-surface text-on-surface font-label-sm text-label-sm rounded-md border border-outline-variant/20">TS</span>
+                            </div>
+                        </div>
+                        <div class="p-8 bg-surface-container-low rounded-2xl shadow-sm hover:shadow-lg hover:-translate-y-2 transition-all duration-300 group reveal-on-scroll">
+                            <div class="w-14 h-14 bg-primary/5 rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-on-primary transition-colors text-primary">
+                                <span class="material-symbols-outlined text-[28px]">dns</span>
+                            </div>
+                            <h4 class="font-headline-md text-primary mb-3">Backend Architecture</h4>
+                            <p class="font-body-md text-on-surface-variant mb-6">Designing scalable APIs and robust database schemas for complex data requirements.</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 bg-surface text-on-surface font-label-sm text-label-sm rounded-md border border-outline-variant/20">Node.js</span>
+                                <span class="px-3 py-1 bg-surface text-on-surface font-label-sm text-label-sm rounded-md border border-outline-variant/20">PostgreSQL</span>
+                                <span class="px-3 py-1 bg-surface text-on-surface font-label-sm text-label-sm rounded-md border border-outline-variant/20">REST</span>
+                            </div>
+                        </div>
+                        <div class="p-8 bg-surface-container-low rounded-2xl shadow-sm hover:shadow-lg hover:-translate-y-2 transition-all duration-300 group reveal-on-scroll">
+                            <div class="w-14 h-14 bg-primary/5 rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-on-primary transition-colors text-primary">
+                                <span class="material-symbols-outlined text-[28px]">terminal</span>
+                            </div>
+                            <h4 class="font-headline-md text-primary mb-3">System Design</h4>
+                            <p class="font-body-md text-on-surface-variant mb-6">Structuring applications for longevity, maintainability, and optimal performance.</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 bg-surface text-on-surface font-label-sm text-label-sm rounded-md border border-outline-variant/20">Docker</span>
+                                <span class="px-3 py-1 bg-surface text-on-surface font-label-sm text-label-sm rounded-md border border-outline-variant/20">Git</span>
+                                <span class="px-3 py-1 bg-surface text-on-surface font-label-sm text-label-sm rounded-md border border-outline-variant/20">CI/CD</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- ═══════ SECTION 2 · ABOUT ═══════ -->
+            <section id="about" class="relative w-full pt-section-padding pb-stack-lg bg-surface flex flex-col items-center justify-center min-h-[512px] overflow-hidden group">
+                <!-- Grid bg -->
+                <div class="absolute inset-0 opacity-[0.02] pointer-events-none">
+                    <svg class="w-full h-full" height="100%" width="100%" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <pattern height="40" id="grid" patternUnits="userSpaceOnUse" width="40">
+                                <path d="M 40 0 L 0 0 0 40" fill="none" stroke="currentColor" stroke-width="1"></path>
+                            </pattern>
+                        </defs>
+                        <rect fill="url(#grid)" height="100%" width="100%"></rect>
+                    </svg>
+                </div>
+                <div class="absolute -top-[20%] -right-[10%] w-[600px] h-[600px] bg-primary-fixed-dim/20 rounded-full blur-[120px] pointer-events-none"></div>
+                <div class="absolute -bottom-[20%] -left-[10%] w-[500px] h-[500px] bg-secondary-fixed/20 rounded-full blur-[100px] pointer-events-none"></div>
+                <div class="max-w-container-max mx-auto px-gutter relative z-10 w-full flex flex-col items-center text-center">
+                    <span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest mb-stack-sm animate-fade-in-up" style="animation-delay: 100ms; animation-fill-mode: both;">Introduction</span>
+                    <h2 class="font-display text-display text-on-surface mb-stack-md max-w-[800px] reveal-on-scroll">
+                        Bridging academic theory with elegant, modern <span class="text-secondary italic">architecture</span>.
+                    </h2>
+                    <p class="font-body-lg text-body-lg text-on-surface-variant max-w-[600px] reveal-on-scroll">
+                        I am a dedicated Computer Science student at Vimal Jyothi Engineering College, focused on building robust, scalable systems and exploring the frontiers of intelligent computing.
+                    </p>
+                </div>
+            </section>
+
+            <!-- About Detail -->
+            <section class="w-full py-stack-lg bg-surface">
+                <div class="max-w-container-max mx-auto px-gutter">
+                    <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-start relative">
+                        <!-- Portrait sidebar -->
+                        <div class="md:col-span-4 md:sticky md:top-[120px] reveal-on-scroll">
+                            <div class="aspect-[3/4] w-full rounded-2xl overflow-hidden shadow-xl shadow-surface-tint/5 relative group bg-surface-container">
+                                <img class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105 mix-blend-luminosity" alt="Alosh Benny — About portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9CYBkCfnAE6tOVZXI-Qbjk4Mnk0eibpCNQGm4KdOL2VBhgeNY7cixNSE4p1Mi_HoIPUfy6_WG3AilZV_MxOhtDtCDWytRDCQsLyhXSkR7X-IyavGO-GHpp0XJkTd4KVN6lTsczONgi1doChYGFoy1pKQh5BMA1h0lQhzekDKZt5p-NkI8OqhQQ5uHTmC6Ys1M2C-MsXn5WKUMXHbh-V4Qsr-R3uapJ4deAquvT3P7m6s0Y42theYonw" />
+                                <div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                            </div>
+                            <div class="mt-stack-md hidden md:flex flex-col gap-4">
+                                <div class="flex items-center gap-3">
+                                    <span class="material-symbols-outlined text-outline-variant text-[20px]">location_on</span>
+                                    <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Kerala, India</span>
+                                </div>
+                                <div class="flex items-center gap-3">
+                                    <span class="material-symbols-outlined text-outline-variant text-[20px]">school</span>
+                                    <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">VJEC '25</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- About text -->
+                        <div class="md:col-span-7 md:col-start-6 flex flex-col gap-stack-lg mt-stack-lg md:mt-0">
+                            <div class="flex flex-col gap-stack-sm reveal-on-scroll">
+                                <h2 class="font-headline-lg text-headline-lg text-on-surface">The Academic Pursuit</h2>
+                                <div class="w-12 h-1 bg-secondary rounded-full mb-4"></div>
+                                <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                                    My journey in Computer Science is defined by a rigorous commitment to understanding the fundamental principles of computation. At Vimal Jyothi Engineering College, I have cultivated a deep appreciation for algorithmic efficiency, data structures, and the theoretical underpinnings that govern modern software systems. I approach coding not merely as a tool for creating, but as a discipline of logical structuring and architectural design.
+                                </p>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter reveal-on-scroll">
+                                <div class="bg-surface-container-lowest p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow duration-300 relative overflow-hidden group">
+                                    <div class="absolute -right-4 -bottom-4 w-24 h-24 bg-primary-fixed-dim/30 rounded-full blur-xl group-hover:scale-150 transition-transform duration-700"></div>
+                                    <span class="material-symbols-outlined text-secondary text-[32px] mb-6 block" style="font-variation-settings: 'FILL' 1;">code_blocks</span>
+                                    <h3 class="font-headline-md text-headline-md text-on-surface mb-3">Modern Web</h3>
+                                    <p class="font-body-md text-body-md text-on-surface-variant">
+                                        Architecting responsive, high-performance web applications using contemporary frameworks. Emphasizing clean code, state management, and seamless user experiences.
+                                    </p>
+                                </div>
+                                <div class="bg-surface-container-lowest p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow duration-300 relative overflow-hidden group">
+                                    <div class="absolute -right-4 -bottom-4 w-24 h-24 bg-tertiary-fixed-dim/30 rounded-full blur-xl group-hover:scale-150 transition-transform duration-700"></div>
+                                    <span class="material-symbols-outlined text-on-surface text-[32px] mb-6 block" style="font-variation-settings: 'FILL' 1;">psychology</span>
+                                    <h3 class="font-headline-md text-headline-md text-on-surface mb-3">Artificial Intelligence</h3>
+                                    <p class="font-body-md text-body-md text-on-surface-variant">
+                                        Exploring machine learning models, neural networks, and data analytics. Fascinated by the potential of AI to solve complex, real-world problems.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-stack-sm reveal-on-scroll">
+                                <h2 class="font-headline-lg text-headline-lg text-on-surface">Career Trajectory</h2>
+                                <div class="w-12 h-1 bg-secondary rounded-full mb-4"></div>
+                                <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                                    My goal is to integrate into a forward-thinking technology firm or research institution where I can contribute to mission-critical systems. I aim to evolve into a Lead Architect role, guiding technical strategy and mentoring the next generation of engineers. I am driven by environments that prioritize structured thinking, continuous learning, and the pursuit of technical excellence over superficial trends.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- ═══════ SECTION 3 · SKILLS ═══════ -->
+            <section id="skills" class="w-full bg-surface">
+                <!-- Skills Header -->
+                <div class="relative w-full max-w-[1200px] mx-auto px-gutter pt-section-padding pb-stack-md">
+                    <div class="relative z-10 flex flex-col md:flex-row md:items-end justify-between gap-stack-md reveal-on-scroll">
+                        <div class="flex flex-col max-w-2xl">
+                            <h2 class="font-display text-display text-primary mb-6">Technical Arsenal</h2>
+                            <p class="font-body-lg text-body-lg text-on-surface-variant">
+                                A comprehensive overview of my technical capabilities, ranging from low-level systems programming to modern web architectures and deployment strategies.
+                            </p>
+                        </div>
+                        <div class="hidden md:flex flex-col items-end">
+                            <div class="w-16 h-16 rounded-full bg-surface-container-high flex items-center justify-center shadow-sm">
+                                <span class="material-symbols-outlined text-[32px] text-primary">terminal</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="absolute top-0 right-0 w-[600px] h-[600px] bg-gradient-to-bl from-primary-fixed/20 to-transparent rounded-full blur-3xl -z-10 pointer-events-none transform translate-x-1/4 -translate-y-1/4"></div>
+                </div>
+
+                <!-- Skills Grid -->
+                <div class="w-full max-w-[1200px] mx-auto px-gutter pb-section-padding">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+                        <!-- Programming -->
+                        <div class="bg-surface-container-lowest shadow-sm hover:shadow-md transition-shadow duration-300 rounded-xl p-stack-md flex flex-col gap-6 relative group transform hover:-translate-y-1 reveal-on-scroll">
+                            <div class="flex items-center gap-4 border-b border-surface-container-highest pb-4">
+                                <div class="w-12 h-12 rounded-lg bg-primary-fixed flex items-center justify-center text-on-primary-fixed">
+                                    <span class="material-symbols-outlined">code</span>
+                                </div>
+                                <h3 class="font-headline-md text-headline-md text-primary">Programming</h3>
+                            </div>
+                            <div class="flex flex-wrap gap-3">
+                                <div class="bg-surface-container text-on-surface px-4 py-2 rounded-full font-label-sm text-label-sm group-hover:bg-surface-container-high transition-colors">Python</div>
+                                <div class="bg-surface-container text-on-surface px-4 py-2 rounded-full font-label-sm text-label-sm group-hover:bg-surface-container-high transition-colors">Java</div>
+                                <div class="bg-surface-container text-on-surface px-4 py-2 rounded-full font-label-sm text-label-sm group-hover:bg-surface-container-high transition-colors">C++</div>
+                                <div class="bg-surface-container text-on-surface px-4 py-2 rounded-full font-label-sm text-label-sm group-hover:bg-surface-container-high transition-colors">JavaScript</div>
+                                <div class="bg-surface-container text-on-surface px-4 py-2 rounded-full font-label-sm text-label-sm group-hover:bg-surface-container-high transition-colors">TypeScript</div>
+                            </div>
+                            <div class="mt-auto pt-4">
+                                <div class="w-full h-1 bg-surface-container-high rounded-full overflow-hidden">
+                                    <div class="h-full bg-secondary w-[90%] rounded-full"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Web Dev -->
+                        <div class="bg-surface-container-lowest shadow-sm hover:shadow-md transition-shadow duration-300 rounded-xl p-stack-md flex flex-col gap-6 relative group transform hover:-translate-y-1 reveal-on-scroll">
+                            <div class="flex items-center gap-4 border-b border-surface-container-highest pb-4">
+                                <div class="w-12 h-12 rounded-lg bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed">
+                                    <span class="material-symbols-outlined">web</span>
+                                </div>
+                                <h3 class="font-headline-md text-headline-md text-primary">Web Development</h3>
+                            </div>
+                            <div class="flex flex-wrap gap-3">
+                                <div class="bg-surface-container text-on-surface px-4 py-2 rounded-full font-label-sm text-label-sm group-hover:bg-surface-container-high transition-colors">React</div>
+                                <div class="bg-surface-container text-on-surface px-4 py-2 rounded-full font-label-sm text-label-sm group-hover:bg-surface-container-high transition-colors">Tailwind CSS</div>
+                                <div class="bg-surface-container text-on-surface px-4 py-2 rounded-full font-label-sm text-label-sm group-hover:bg-surface-container-high transition-colors">Node.js</div>
+                                <div class="bg-surface-container text-on-surface px-4 py-2 rounded-full font-label-sm text-label-sm group-hover:bg-surface-container-high transition-colors">Next.js</div>
+                                <div class="bg-surface-container text-on-surface px-4 py-2 rounded-full font-label-sm text-label-sm group-hover:bg-surface-container-high transition-colors">REST APIs</div>
+                            </div>
+                            <div class="mt-auto pt-4">
+                                <div class="w-full h-1 bg-surface-container-high rounded-full overflow-hidden">
+                                    <div class="h-full bg-secondary w-[85%] rounded-full"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Tools -->
+                        <div class="bg-surface-container-lowest shadow-sm hover:shadow-md transition-shadow duration-300 rounded-xl p-stack-md flex flex-col gap-6 relative group transform hover:-translate-y-1 reveal-on-scroll">
+                            <div class="flex items-center gap-4 border-b border-surface-container-highest pb-4">
+                                <div class="w-12 h-12 rounded-lg bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed">
+                                    <span class="material-symbols-outlined">build</span>
+                                </div>
+                                <h3 class="font-headline-md text-headline-md text-primary">Tools &amp; Infrastructure</h3>
+                            </div>
+                            <div class="flex flex-wrap gap-3">
+                                <div class="bg-surface-container text-on-surface px-4 py-2 rounded-full font-label-sm text-label-sm group-hover:bg-surface-container-high transition-colors">Git</div>
+                                <div class="bg-surface-container text-on-surface px-4 py-2 rounded-full font-label-sm text-label-sm group-hover:bg-surface-container-high transition-colors">VS Code</div>
+                                <div class="bg-surface-container text-on-surface px-4 py-2 rounded-full font-label-sm text-label-sm group-hover:bg-surface-container-high transition-colors">Docker</div>
+                                <div class="bg-surface-container text-on-surface px-4 py-2 rounded-full font-label-sm text-label-sm group-hover:bg-surface-container-high transition-colors">AWS (EC2, S3)</div>
+                                <div class="bg-surface-container text-on-surface px-4 py-2 rounded-full font-label-sm text-label-sm group-hover:bg-surface-container-high transition-colors">Linux/Unix</div>
+                            </div>
+                            <div class="mt-auto pt-4">
+                                <div class="w-full h-1 bg-surface-container-high rounded-full overflow-hidden">
+                                    <div class="h-full bg-secondary w-[80%] rounded-full"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Core Competencies -->
+                        <div class="bg-surface-container-lowest shadow-sm hover:shadow-md transition-shadow duration-300 rounded-xl p-stack-md flex flex-col gap-6 relative group transform hover:-translate-y-1 reveal-on-scroll">
+                            <div class="flex items-center gap-4 border-b border-surface-container-highest pb-4">
+                                <div class="w-12 h-12 rounded-lg bg-surface-variant flex items-center justify-center text-on-surface-variant">
+                                    <span class="material-symbols-outlined">psychology</span>
+                                </div>
+                                <h3 class="font-headline-md text-headline-md text-primary">Core Competencies</h3>
+                            </div>
+                            <div class="flex flex-wrap gap-3">
+                                <div class="bg-surface-container text-on-surface px-4 py-2 rounded-full font-label-sm text-label-sm group-hover:bg-surface-container-high transition-colors">Agile Methodology</div>
+                                <div class="bg-surface-container text-on-surface px-4 py-2 rounded-full font-label-sm text-label-sm group-hover:bg-surface-container-high transition-colors">Problem Solving</div>
+                                <div class="bg-surface-container text-on-surface px-4 py-2 rounded-full font-label-sm text-label-sm group-hover:bg-surface-container-high transition-colors">System Design</div>
+                                <div class="bg-surface-container text-on-surface px-4 py-2 rounded-full font-label-sm text-label-sm group-hover:bg-surface-container-high transition-colors">Object-Oriented Design</div>
+                                <div class="bg-surface-container text-on-surface px-4 py-2 rounded-full font-label-sm text-label-sm group-hover:bg-surface-container-high transition-colors">Data Structures</div>
+                            </div>
+                            <div class="mt-auto pt-4">
+                                <div class="w-full h-1 bg-surface-container-high rounded-full overflow-hidden">
+                                    <div class="h-full bg-secondary w-[95%] rounded-full"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Continuous Learning -->
+                <div class="w-full bg-surface-container-low py-section-padding px-gutter">
+                    <div class="max-w-[1200px] mx-auto flex flex-col lg:flex-row gap-stack-lg items-center">
+                        <div class="w-full lg:w-1/2 reveal-on-scroll">
+                            <h3 class="font-display text-display text-primary mb-6">Continuous Learning</h3>
+                            <p class="font-body-lg text-body-lg text-on-surface-variant mb-8">
+                                My foundation is built on academic rigor, but my expertise is sharpened through continuous exploration of emerging technologies and industry-standard certifications.
+                            </p>
+                            <a class="inline-flex items-center gap-2 px-6 py-3 bg-primary text-on-primary rounded-lg font-button text-button hover:bg-primary/90 transition-colors shadow-sm hover:shadow-md" href="#education">
+                                View Certifications <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+                            </a>
+                        </div>
+                        <div class="w-full lg:w-1/2 grid grid-cols-2 gap-4 reveal-on-scroll">
+                            <div class="aspect-square bg-surface-container-highest rounded-2xl p-6 flex flex-col justify-between shadow-sm relative overflow-hidden group">
+                                <span class="material-symbols-outlined text-[32px] text-secondary">workspace_premium</span>
+                                <div class="font-label-sm text-label-sm text-on-surface">Cloud Architecture</div>
+                                <div class="absolute -bottom-8 -right-8 w-32 h-32 bg-secondary-fixed/50 rounded-full blur-2xl group-hover:bg-secondary-fixed/80 transition-colors"></div>
+                            </div>
+                            <div class="aspect-square bg-surface-container-highest rounded-2xl p-6 flex flex-col justify-between shadow-sm relative overflow-hidden group mt-8">
+                                <span class="material-symbols-outlined text-[32px] text-tertiary">security</span>
+                                <div class="font-label-sm text-label-sm text-on-surface">Secure Coding Practices</div>
+                                <div class="absolute -bottom-8 -right-8 w-32 h-32 bg-tertiary-fixed/50 rounded-full blur-2xl group-hover:bg-tertiary-fixed/80 transition-colors"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- ═══════ SECTION 4 · PROJECTS ═══════ -->
+            <section id="projects" class="w-full max-w-[1200px] mx-auto px-gutter py-section-padding">
+                <div class="mb-stack-lg reveal-on-scroll">
+                    <h2 class="font-display text-display text-primary tracking-tight mb-4">Selected Works</h2>
+                    <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                        A curated collection of architectural solutions and high-performance software systems. These projects reflect a commitment to clean code, scalable design, and exceptional user experiences.
+                    </p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-gutter gap-y-stack-md relative">
+                    <!-- Project 1: Nexus Mesh -->
+                    <article class="group flex flex-col bg-surface-container-lowest rounded-xl shadow-[0_4px_20px_rgba(15,23,42,0.05)] hover:shadow-[0_12px_30px_rgba(15,23,42,0.08)] hover:-translate-y-1 transition-all duration-300 ease-out overflow-hidden relative z-10 reveal-on-scroll">
+                        <div class="relative w-full aspect-video p-unit bg-surface-container-low">
+                            <div class="w-full h-full rounded-lg overflow-hidden relative">
+                                <div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDmnH0iMjlNJKWhTRIhWeqTvboGrqLqZYQjFUky3E9cOy0IREzPDWbYnbVZuXil0jNwGm6EFDDZCu9qFVdC75cw9hctxhb-L3jUkv6QCNnHMY28zymouFjAF4SqZVWopnQ31bIu-mOlAirPDez0zfD6KSQKvJ0OoCKqJLj1cmoiSnTYnWEdCYkDFt63JOejkwtJUMVZOhXHIdfAFqreWhDTw6AjVDN63n4-asxxnanHisDtSO0epi-Rlg')"></div>
+                                <div class="absolute inset-0 bg-gradient-to-t from-primary/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                            </div>
+                        </div>
+                        <div class="p-gutter flex flex-col flex-1">
+                            <div class="flex justify-between items-start mb-4">
+                                <h3 class="font-headline-md text-headline-md text-primary">Nexus Mesh</h3>
+                                <span class="font-label-sm text-label-sm text-secondary bg-secondary-fixed/50 px-2 py-1 rounded">2024</span>
+                            </div>
+                            <p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-1">
+                                A high-throughput distributed tracing and observability platform designed for microservice architectures. Implements custom stream processing to aggregate metrics with sub-millisecond latency.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-6">
+                                <span class="font-label-sm text-label-sm text-primary bg-surface-container px-3 py-1.5 rounded-md">Go</span>
+                                <span class="font-label-sm text-label-sm text-primary bg-surface-container px-3 py-1.5 rounded-md">gRPC</span>
+                                <span class="font-label-sm text-label-sm text-primary bg-surface-container px-3 py-1.5 rounded-md">React</span>
+                                <span class="font-label-sm text-label-sm text-primary bg-surface-container px-3 py-1.5 rounded-md">PostgreSQL</span>
+                            </div>
+                            <div class="flex items-center gap-4 mt-auto pt-4 relative before:absolute before:top-0 before:left-0 before:w-full before:h-[1px] before:bg-surface-container-high">
+                                <a class="flex items-center gap-2 font-button text-button text-secondary hover:text-secondary-container transition-colors" href="#">
+                                    <span class="material-symbols-outlined text-[18px]">code</span> View Source
+                                </a>
+                                <a class="flex items-center gap-2 font-button text-button text-secondary hover:text-secondary-container transition-colors" href="#">
+                                    <span class="material-symbols-outlined text-[18px]">open_in_new</span> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2: Cognitive Engine -->
+                    <article class="group flex flex-col bg-surface-container-lowest rounded-xl shadow-[0_4px_20px_rgba(15,23,42,0.05)] hover:shadow-[0_12px_30px_rgba(15,23,42,0.08)] hover:-translate-y-1 transition-all duration-300 ease-out overflow-hidden relative z-10 reveal-on-scroll">
+                        <div class="relative w-full aspect-video p-unit bg-surface-container-low">
+                            <div class="w-full h-full rounded-lg overflow-hidden relative">
+                                <div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBSBIdd3Gve44vhW6jSgmdcw0XxS3BuiAU7i6kWTAs1ZOm3x4GpVdAMnGHRRWCeMAaN1AOeOXtZkK-k5ec3NGp2z0WF6u9efMvdlyGrRHZ-eErsC3GVrifQkIgAjuwpYFr4d03WQkk0y5jCW86EFYTTeelRkwXLHXBhiAhJyR4VWAKgg9XFQaGAIoizIpSptBN62NXDgs-8FdOHbjatYegtzXsDjWRp-graIkRMnLvz-d1wBTFjqJAMmA')"></div>
+                                <div class="absolute inset-0 bg-gradient-to-t from-primary/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                            </div>
+                        </div>
+                        <div class="p-gutter flex flex-col flex-1">
+                            <div class="flex justify-between items-start mb-4">
+                                <h3 class="font-headline-md text-headline-md text-primary">Cognitive Engine</h3>
+                                <span class="font-label-sm text-label-sm text-secondary bg-secondary-fixed/50 px-2 py-1 rounded">2023</span>
+                            </div>
+                            <p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-1">
+                                A lightweight machine learning framework optimized for edge computing devices. Features a custom inference engine that reduces memory footprint by 40% without sacrificing accuracy.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-6">
+                                <span class="font-label-sm text-label-sm text-primary bg-surface-container px-3 py-1.5 rounded-md">C++</span>
+                                <span class="font-label-sm text-label-sm text-primary bg-surface-container px-3 py-1.5 rounded-md">Python</span>
+                                <span class="font-label-sm text-label-sm text-primary bg-surface-container px-3 py-1.5 rounded-md">CUDA</span>
+                                <span class="font-label-sm text-label-sm text-primary bg-surface-container px-3 py-1.5 rounded-md">TensorRT</span>
+                            </div>
+                            <div class="flex items-center gap-4 mt-auto pt-4 relative before:absolute before:top-0 before:left-0 before:w-full before:h-[1px] before:bg-surface-container-high">
+                                <a class="flex items-center gap-2 font-button text-button text-secondary hover:text-secondary-container transition-colors" href="#">
+                                    <span class="material-symbols-outlined text-[18px]">code</span> View Source
+                                </a>
+                                <a class="flex items-center gap-2 font-button text-button text-on-surface-variant/40 cursor-not-allowed" href="#">
+                                    <span class="material-symbols-outlined text-[18px]">lock</span> Private Research
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Decorative blob -->
+                    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-secondary-fixed/20 blur-[100px] rounded-full -z-10 pointer-events-none mix-blend-multiply opacity-50"></div>
+                </div>
+            </section>
+
+            <!-- Project Metrics -->
+            <section class="w-full bg-surface-container-low py-stack-lg overflow-hidden relative">
+                <div class="max-w-[1200px] mx-auto px-gutter relative z-10">
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-gutter">
+                        <div class="flex flex-col gap-2 p-gutter border-l border-outline-variant/30 reveal-on-scroll">
+                            <span class="font-display text-headline-lg text-primary counter-animate" data-target="15">0</span>
+                            <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Projects Shipped</span>
+                        </div>
+                        <div class="flex flex-col gap-2 p-gutter border-l border-outline-variant/30 reveal-on-scroll">
+                            <span class="font-display text-headline-lg text-primary counter-animate" data-target="250">0</span>
+                            <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Stars on GitHub</span>
+                        </div>
+                        <div class="flex flex-col gap-2 p-gutter border-l border-outline-variant/30 reveal-on-scroll">
+                            <span class="font-display text-headline-lg text-primary counter-animate" data-target="12">0</span>
+                            <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Open Source PRs</span>
+                        </div>
+                        <div class="flex flex-col gap-2 p-gutter border-l border-outline-variant/30 reveal-on-scroll">
+                            <span class="font-display text-headline-lg text-primary counter-animate" data-target="4">0</span>
+                            <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Awards Won</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- ═══════ SECTION 5 · EDUCATION & CERTIFICATES ═══════ -->
+            <section id="education" class="w-full relative py-section-padding px-gutter">
+                <div class="max-w-container-max mx-auto">
+                    <div class="mb-stack-lg relative reveal-on-scroll">
+                        <div class="absolute -top-16 -left-8 text-[120px] font-display text-outline-variant/10 select-none hidden md:block" style="writing-mode: vertical-rl;">03</div>
+                        <h2 class="font-display text-display text-primary mb-4 relative z-10">Academic Excellence</h2>
+                        <p class="font-body-lg text-body-lg text-on-surface-variant max-w-[600px] relative z-10">A rigorous foundation in computer science engineering, complemented by continuous professional development and specialized certifications.</p>
+                    </div>
+
+                    <div class="flex flex-col lg:flex-row gap-stack-lg">
+                        <!-- Education Timeline -->
+                        <div class="flex-1 w-full relative">
+                            <h3 class="font-headline-lg text-headline-lg text-on-surface mb-stack-md flex items-center gap-4 reveal-on-scroll">
+                                <span class="material-symbols-outlined text-[32px] text-secondary">school</span>
+                                Education
+                            </h3>
+                            <div class="relative pl-8 before:content-[''] before:absolute before:left-[11px] before:top-4 before:bottom-0 before:w-[2px] before:bg-surface-variant">
+                                <!-- B.Tech -->
+                                <div class="relative mb-stack-md group reveal-on-scroll">
+                                    <div class="absolute left-[-32px] top-1 w-6 h-6 rounded-full bg-surface border-4 border-secondary flex items-center justify-center z-10 group-hover:scale-110 transition-transform"></div>
+                                    <div class="bg-surface-container-low rounded-xl p-6 shadow-sm hover:-translate-y-1 hover:shadow-md transition-all duration-300">
+                                        <div class="flex flex-col md:flex-row md:items-start justify-between mb-4 gap-2">
+                                            <div>
+                                                <h4 class="font-headline-md text-headline-md text-on-surface mb-1">B.Tech in Computer Science Engineering</h4>
+                                                <p class="font-body-md text-body-md text-secondary font-semibold">Vimal Jyothi Engineering College</p>
+                                            </div>
+                                            <div class="text-right">
+                                                <span class="inline-block bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm px-3 py-1 rounded-full whitespace-nowrap mb-2">2019 - 2023</span>
+                                                <p class="font-label-sm text-label-sm text-on-surface-variant whitespace-nowrap">CGPA: <span class="font-bold text-on-surface">8.75/10</span></p>
+                                            </div>
+                                        </div>
+                                        <p class="font-body-md text-body-md text-on-surface-variant mb-4">Comprehensive study in algorithms, data structures, software engineering, and system architecture. Participated in multiple hackathons and led the technical club.</p>
+                                        <div class="flex flex-wrap gap-2">
+                                            <span class="bg-surface text-on-surface font-label-sm text-label-sm px-3 py-1.5 rounded-md shadow-sm">Data Structures</span>
+                                            <span class="bg-surface text-on-surface font-label-sm text-label-sm px-3 py-1.5 rounded-md shadow-sm">Algorithms</span>
+                                            <span class="bg-surface text-on-surface font-label-sm text-label-sm px-3 py-1.5 rounded-md shadow-sm">Database Systems</span>
+                                            <span class="bg-surface text-on-surface font-label-sm text-label-sm px-3 py-1.5 rounded-md shadow-sm">Operating Systems</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Higher Secondary -->
+                                <div class="relative mb-stack-md group reveal-on-scroll">
+                                    <div class="absolute left-[-32px] top-1 w-6 h-6 rounded-full bg-surface border-4 border-outline-variant flex items-center justify-center z-10 group-hover:border-primary-fixed-dim transition-colors"></div>
+                                    <div class="bg-surface-container-lowest rounded-xl p-6 shadow-sm hover:-translate-y-1 hover:shadow-md transition-all duration-300 border border-outline-variant/20">
+                                        <div class="flex flex-col md:flex-row md:items-start justify-between mb-2 gap-2">
+                                            <div>
+                                                <h4 class="font-headline-md text-headline-md text-on-surface mb-1">Higher Secondary Education</h4>
+                                                <p class="font-body-md text-body-md text-on-surface-variant">St. Jude's Public School</p>
+                                            </div>
+                                            <div class="text-right">
+                                                <span class="inline-block bg-surface-variant text-on-surface-variant font-label-sm text-label-sm px-3 py-1 rounded-full whitespace-nowrap mb-2">2017 - 2019</span>
+                                            </div>
+                                        </div>
+                                        <p class="font-label-sm text-label-sm text-on-surface-variant">Science Stream (Physics, Chemistry, Mathematics, Computer Science)</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Certificates -->
+                        <div class="flex-1 w-full">
+                            <h3 class="font-headline-lg text-headline-lg text-on-surface mb-stack-md flex items-center gap-4 reveal-on-scroll">
+                                <span class="material-symbols-outlined text-[32px] text-secondary">workspace_premium</span>
+                                Certifications
+                            </h3>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-6">
+                                <!-- AWS -->
+                                <div class="bg-surface-container-low rounded-xl overflow-hidden shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300 flex flex-col group cursor-pointer reveal-on-scroll">
+                                    <div class="h-32 bg-primary-fixed relative overflow-hidden flex items-center justify-center">
+                                        <span class="material-symbols-outlined text-[64px] text-primary opacity-20 absolute -right-4 -bottom-4 group-hover:scale-110 transition-transform">cloud</span>
+                                        <div class="bg-surface/90 px-4 py-2 rounded-lg shadow-sm backdrop-blur-sm z-10 relative mt-4">
+                                            <span class="font-label-sm text-label-sm text-primary font-bold">AWS Certified Solutions Architect</span>
+                                        </div>
+                                    </div>
+                                    <div class="p-6 flex-1 flex flex-col justify-between">
+                                        <div>
+                                            <p class="font-body-md text-body-md text-on-surface-variant mb-1">Amazon Web Services</p>
+                                            <p class="font-label-sm text-label-sm text-outline mb-4">Issued: Oct 2023</p>
+                                        </div>
+                                        <a class="font-button text-button text-secondary hover:text-secondary-fixed-variant flex items-center gap-1 self-start" href="#">View Credential <span class="material-symbols-outlined text-[16px]">open_in_new</span></a>
+                                    </div>
+                                </div>
+
+                                <!-- React -->
+                                <div class="bg-surface-container-low rounded-xl overflow-hidden shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300 flex flex-col group cursor-pointer reveal-on-scroll">
+                                    <div class="h-32 bg-secondary-fixed relative overflow-hidden flex items-center justify-center">
+                                        <span class="material-symbols-outlined text-[64px] text-secondary opacity-20 absolute -left-4 -bottom-4 group-hover:scale-110 transition-transform">code</span>
+                                        <div class="bg-surface/90 px-4 py-2 rounded-lg shadow-sm backdrop-blur-sm z-10 relative mt-4">
+                                            <span class="font-label-sm text-label-sm text-secondary font-bold">Full Stack React Developer</span>
+                                        </div>
+                                    </div>
+                                    <div class="p-6 flex-1 flex flex-col justify-between">
+                                        <div>
+                                            <p class="font-body-md text-body-md text-on-surface-variant mb-1">Meta (Coursera)</p>
+                                            <p class="font-label-sm text-label-sm text-outline mb-4">Issued: Jul 2022</p>
+                                        </div>
+                                        <a class="font-button text-button text-secondary hover:text-secondary-fixed-variant flex items-center gap-1 self-start" href="#">View Credential <span class="material-symbols-outlined text-[16px]">open_in_new</span></a>
+                                    </div>
+                                </div>
+
+                                <!-- Database -->
+                                <div class="bg-surface-container-low rounded-xl overflow-hidden shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300 flex flex-col group cursor-pointer reveal-on-scroll">
+                                    <div class="h-32 bg-tertiary-fixed relative overflow-hidden flex items-center justify-center">
+                                        <span class="material-symbols-outlined text-[64px] text-tertiary opacity-20 absolute right-4 top-4 group-hover:scale-110 transition-transform">database</span>
+                                        <div class="bg-surface/90 px-4 py-2 rounded-lg shadow-sm backdrop-blur-sm z-10 relative mt-4">
+                                            <span class="font-label-sm text-label-sm text-tertiary font-bold">Advanced Database Systems</span>
+                                        </div>
+                                    </div>
+                                    <div class="p-6 flex-1 flex flex-col justify-between">
+                                        <div>
+                                            <p class="font-body-md text-body-md text-on-surface-variant mb-1">Stanford Online</p>
+                                            <p class="font-label-sm text-label-sm text-outline mb-4">Issued: Jan 2022</p>
+                                        </div>
+                                        <a class="font-button text-button text-secondary hover:text-secondary-fixed-variant flex items-center gap-1 self-start" href="#">View Credential <span class="material-symbols-outlined text-[16px]">open_in_new</span></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- ═══════ SECTION 6 · CONTACT ═══════ -->
+            <section id="contact" class="w-full max-w-[1200px] mx-auto px-gutter py-section-padding">
+                <div class="flex flex-col items-center justify-center text-center max-w-[800px] mx-auto mb-stack-lg reveal-on-scroll">
+                    <div class="inline-flex items-center gap-2 mb-stack-sm">
+                        <span class="w-8 h-[2px] bg-secondary"></span>
+                        <span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">Contact</span>
+                        <span class="w-8 h-[2px] bg-secondary"></span>
+                    </div>
+                    <h2 class="font-display text-display text-on-surface mb-stack-sm">Let's Connect</h2>
+                    <p class="font-body-lg text-body-lg text-on-surface-variant max-w-[600px]">Have a project, opportunity, or idea? Feel free to get in touch. I'm always open to discussing new challenges and creative collaborations.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+                    <!-- Contact Info Panel -->
+                    <div class="md:col-span-5 flex flex-col gap-stack-md bg-surface-container p-stack-md md:p-stack-lg rounded-xl shadow-sm relative overflow-hidden group reveal-on-scroll">
+                        <div class="absolute -top-32 -right-32 w-64 h-64 bg-secondary/10 rounded-full blur-3xl group-hover:bg-secondary/20 transition-all duration-700"></div>
+                        <div>
+                            <h3 class="font-headline-lg text-headline-lg text-on-surface mb-unit">Get in touch</h3>
+                            <p class="font-body-md text-body-md text-on-surface-variant">Reach out via email or connect on social media. I try to respond within 24 hours.</p>
+                        </div>
+                        <div class="flex flex-col gap-6 mt-stack-sm z-10">
+                            <a class="group flex items-center gap-4 text-on-surface hover:text-secondary transition-colors" href="mailto:hello@aloshbenny.com">
+                                <div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center group-hover:bg-secondary/10 transition-colors shadow-sm">
+                                    <span class="material-symbols-outlined text-[24px]">mail</span>
+                                </div>
+                                <div class="flex flex-col">
+                                    <span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Email</span>
+                                    <span class="font-button text-button">hello@aloshbenny.com</span>
+                                </div>
+                            </a>
+                            <a class="group flex items-center gap-4 text-on-surface hover:text-secondary transition-colors" href="#">
+                                <div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center group-hover:bg-secondary/10 transition-colors shadow-sm">
+                                    <span class="material-symbols-outlined text-[24px]">work</span>
+                                </div>
+                                <div class="flex flex-col">
+                                    <span class="font-label-sm text-label-sm text-on-surface-variant uppercase">LinkedIn</span>
+                                    <span class="font-button text-button">/in/aloshbenny</span>
+                                </div>
+                            </a>
+                            <a class="group flex items-center gap-4 text-on-surface hover:text-secondary transition-colors" href="#">
+                                <div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center group-hover:bg-secondary/10 transition-colors shadow-sm">
+                                    <span class="material-symbols-outlined text-[24px]">code</span>
+                                </div>
+                                <div class="flex flex-col">
+                                    <span class="font-label-sm text-label-sm text-on-surface-variant uppercase">GitHub</span>
+                                    <span class="font-button text-button">@aloshbenny</span>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="mt-auto pt-stack-md border-t border-outline-variant/20 z-10">
+                            <p class="font-label-sm text-label-sm text-on-surface-variant mb-unit uppercase">Current Location</p>
+                            <p class="font-body-md text-body-md text-on-surface">Kerala, India</p>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="md:col-span-7 bg-surface p-stack-md md:p-stack-lg rounded-xl shadow-lg relative reveal-on-scroll">
+                        <form class="flex flex-col gap-stack-sm relative z-10" id="contactForm" novalidate="">
+                            <div class="flex flex-col md:flex-row gap-stack-sm">
+                                <div class="flex-1 flex flex-col gap-2 relative">
+                                    <label class="font-body-md text-body-md text-on-surface font-semibold" for="name">Name</label>
+                                    <input class="bg-surface-container-lowest border border-outline-variant text-on-surface font-body-md text-body-md px-4 py-3 rounded-lg focus:outline-none focus:border-secondary focus:ring-4 focus:ring-secondary/10 transition-all placeholder:text-on-surface-variant/50" id="name" name="name" placeholder="John Doe" required="" type="text" />
+                                    <span class="error-msg absolute -bottom-6 left-0 font-label-sm text-label-sm text-error hidden opacity-0 transition-opacity">Name is required</span>
+                                </div>
+                                <div class="flex-1 flex flex-col gap-2 relative">
+                                    <label class="font-body-md text-body-md text-on-surface font-semibold" for="email">Email</label>
+                                    <input class="bg-surface-container-lowest border border-outline-variant text-on-surface font-body-md text-body-md px-4 py-3 rounded-lg focus:outline-none focus:border-secondary focus:ring-4 focus:ring-secondary/10 transition-all placeholder:text-on-surface-variant/50" id="email" name="email" placeholder="john@example.com" required="" type="email" />
+                                    <span class="error-msg absolute -bottom-6 left-0 font-label-sm text-label-sm text-error hidden opacity-0 transition-opacity">Valid email is required</span>
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-2 relative mt-4">
+                                <label class="font-body-md text-body-md text-on-surface font-semibold" for="subject">Subject</label>
+                                <input class="bg-surface-container-lowest border border-outline-variant text-on-surface font-body-md text-body-md px-4 py-3 rounded-lg focus:outline-none focus:border-secondary focus:ring-4 focus:ring-secondary/10 transition-all placeholder:text-on-surface-variant/50" id="subject" name="subject" placeholder="Project Inquiry" required="" type="text" />
+                            </div>
+                            <div class="flex flex-col gap-2 relative mt-4">
+                                <label class="font-body-md text-body-md text-on-surface font-semibold" for="message">Message</label>
+                                <textarea class="bg-surface-container-lowest border border-outline-variant text-on-surface font-body-md text-body-md px-4 py-3 rounded-lg focus:outline-none focus:border-secondary focus:ring-4 focus:ring-secondary/10 transition-all resize-none placeholder:text-on-surface-variant/50" id="message" name="message" placeholder="Hello, I'd like to discuss..." required="" rows="5"></textarea>
+                                <span class="error-msg absolute -bottom-6 left-0 font-label-sm text-label-sm text-error hidden opacity-0 transition-opacity">Message is required</span>
+                            </div>
+                            <button class="mt-stack-sm self-start inline-flex items-center justify-center gap-2 bg-primary text-on-primary font-button text-button px-8 py-4 rounded-lg shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-200 min-w-[160px]" id="submitBtn" type="submit">
+                                <span>Send Message</span>
+                                <span class="material-symbols-outlined text-[18px]">send</span>
+                            </button>
+                            <div class="hidden mt-4 p-4 bg-primary-container text-on-primary-container rounded-lg items-center gap-2 font-body-md text-body-md transition-opacity duration-300 opacity-0" id="successMsg">
+                                <span class="material-symbols-outlined text-[20px]">check_circle</span>
+                                Message sent successfully! I'll get back to you soon.
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+
+    <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+    <footer class="w-full bg-surface-container-low border-t border-outline-variant/30 py-stack-lg">
+        <div class="max-w-[1200px] mx-auto px-gutter flex flex-col md:flex-row justify-between items-center gap-stack-md">
+            <div class="text-center md:text-left">
+                <p class="font-headline-md text-headline-md text-primary mb-2">Alosh Benny</p>
+                <p class="font-body-md text-on-surface-variant">Modern Architect &amp; Computer Scientist</p>
+            </div>
+            <div class="flex gap-gutter">
+                <a class="flex items-center gap-2 font-button text-button text-on-surface-variant hover:text-secondary transition-all" href="#">
+                    <span class="material-symbols-outlined text-[20px]">code</span> GitHub
+                </a>
+                <a class="flex items-center gap-2 font-button text-button text-on-surface-variant hover:text-secondary transition-all" href="#">
+                    <span class="material-symbols-outlined text-[20px]">work</span> LinkedIn
+                </a>
+                <a class="flex items-center gap-2 font-button text-button text-on-surface-variant hover:text-secondary transition-all" href="mailto:hello@aloshbenny.com">
+                    <span class="material-symbols-outlined text-[20px]">mail</span> Email
+                </a>
+            </div>
+            <div class="text-center md:text-right font-label-sm text-label-sm text-on-surface-variant/60">© 2025. All rights reserved.</div>
+        </div>
+    </footer>
+
+
+    <!-- ═══════════════════════════ JAVASCRIPT ═══════════════════════════ -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+
+            // ── Scroll-triggered reveal animations ──
+            const revealObserver = new IntersectionObserver((entries, obs) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        obs.unobserve(entry.target);
+                    }
+                });
+            }, { root: null, rootMargin: '0px', threshold: 0.12 });
+
+            document.querySelectorAll('.reveal-on-scroll').forEach(el => revealObserver.observe(el));
+
+
+            // ── Counter animation ──
+            const animateValue = (obj, start, end, duration) => {
+                let startTs = null;
+                const step = ts => {
+                    if (!startTs) startTs = ts;
+                    const progress = Math.min((ts - startTs) / duration, 1);
+                    const eased = 1 - Math.pow(1 - progress, 4);
+                    obj.innerHTML = Math.floor(eased * (end - start) + start) + (end > 100 ? '+' : '');
+                    if (progress < 1) requestAnimationFrame(step);
+                };
+                requestAnimationFrame(step);
+            };
+
+            const counterObserver = new IntersectionObserver((entries, obs) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const target = parseInt(entry.target.dataset.target);
+                        animateValue(entry.target, 0, target, 2000);
+                        obs.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.5 });
+
+            document.querySelectorAll('.counter-animate').forEach(c => counterObserver.observe(c));
+
+
+            // ── Active nav link on scroll ──
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('#desktopNav a');
+
+            const highlightNav = () => {
+                const scrollY = window.scrollY + 120;
+                let current = '';
+                sections.forEach(sec => {
+                    if (scrollY >= sec.offsetTop) current = sec.getAttribute('id');
+                });
+                navLinks.forEach(link => {
+                    link.classList.remove('active-link');
+                    if (link.getAttribute('href') === '#' + current) {
+                        link.classList.add('active-link');
+                    }
+                });
+            };
+            window.addEventListener('scroll', highlightNav, { passive: true });
+            highlightNav();
+
+
+            // ── Mobile menu toggle ──
+            const mobileNav = document.getElementById('mobileNav');
+            document.getElementById('menuToggle').addEventListener('click', () => mobileNav.classList.add('open'));
+            document.getElementById('menuClose').addEventListener('click', () => mobileNav.classList.remove('open'));
+            document.querySelectorAll('.mobile-link').forEach(link => {
+                link.addEventListener('click', () => mobileNav.classList.remove('open'));
+            });
+
+
+            // ── Contact form validation ──
+            const form = document.getElementById('contactForm');
+            const submitBtn = document.getElementById('submitBtn');
+            const successMsg = document.getElementById('successMsg');
+            const inputs = form.querySelectorAll('input, textarea');
+
+            const validateEmail = email => String(email).toLowerCase().match(
+                /^(([^<>()[\]\\.,;:\s@"]+(\.[^<>()[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/
+            );
+
+            const showError = (input, message) => {
+                const span = input.parentElement.querySelector('.error-msg');
+                if (span) {
+                    span.textContent = message;
+                    span.classList.remove('hidden');
+                    setTimeout(() => span.classList.remove('opacity-0'), 10);
+                }
+                input.classList.add('border-error');
+                input.classList.remove('border-outline-variant', 'focus:border-secondary', 'focus:ring-secondary/10');
+                input.classList.add('focus:border-error', 'focus:ring-error/10');
+            };
+
+            const clearError = input => {
+                const span = input.parentElement.querySelector('.error-msg');
+                if (span) {
+                    span.classList.add('opacity-0');
+                    setTimeout(() => span.classList.add('hidden'), 300);
+                }
+                input.classList.remove('border-error', 'focus:border-error', 'focus:ring-error/10');
+                input.classList.add('border-outline-variant', 'focus:border-secondary', 'focus:ring-secondary/10');
+            };
+
+            inputs.forEach(input => {
+                input.addEventListener('input', () => clearError(input));
+                input.addEventListener('blur', () => {
+                    if (input.hasAttribute('required') && !input.value.trim()) showError(input, 'This field is required');
+                    else if (input.type === 'email' && input.value.trim() && !validateEmail(input.value)) showError(input, 'Please enter a valid email');
+                });
+            });
+
+            form.addEventListener('submit', e => {
+                e.preventDefault();
+                let valid = true;
+                inputs.forEach(input => {
+                    if (input.hasAttribute('required') && !input.value.trim()) { showError(input, 'This field is required'); valid = false; }
+                    else if (input.type === 'email' && !validateEmail(input.value)) { showError(input, 'Please enter a valid email'); valid = false; }
+                });
+
+                if (valid) {
+                    submitBtn.innerHTML = '<span class="material-symbols-outlined animate-spin">sync</span><span>Sending...</span>';
+                    submitBtn.disabled = true;
+                    submitBtn.classList.add('opacity-70');
+
+                    setTimeout(() => {
+                        form.reset();
+                        submitBtn.innerHTML = '<span>Send Message</span><span class="material-symbols-outlined text-[18px]">send</span>';
+                        submitBtn.disabled = false;
+                        submitBtn.classList.remove('opacity-70');
+
+                        successMsg.classList.remove('hidden');
+                        successMsg.classList.add('flex');
+                        setTimeout(() => successMsg.classList.remove('opacity-0'), 10);
+
+                        setTimeout(() => {
+                            successMsg.classList.add('opacity-0');
+                            setTimeout(() => { successMsg.classList.add('hidden'); successMsg.classList.remove('flex'); }, 300);
+                        }, 5000);
+                    }, 1500);
+                }
+            });
+
+        });
+    </script>
+
+</body>
+</html>
